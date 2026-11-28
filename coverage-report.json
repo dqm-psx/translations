@@ -1,7 +1,7 @@
 {
-  "source_records": 10015,
-  "leaf_records": 10197,
-  "included_rows": 10070,
+  "source_records": 10046,
+  "leaf_records": 10232,
+  "included_rows": 10105,
   "excluded_rows": 127,
   "catalogs": {
     "dialogue/main/0000_1999.json": 1997,
@@ -38,9 +38,13 @@
     "patches/special_floor_colosseum.json": 53,
     "patches/pvp_wagering.json": 23,
     "patches/aibou_exchange.json": 1,
-    "patches/greattree_arena.json": 81,
-    "patches/greatlog_arena.json": 22,
-    "patches/hidden_gate.json": 4
+    "patches/greattree_arena.json": 82,
+    "patches/greatlog_arena.json": 23,
+    "patches/hidden_gate.json": 4,
+    "patches/bank_item_stacks.json": 8,
+    "patches/inventory_sorting.json": 5,
+    "patches/portal_gem.json": 5,
+    "patches/portal_gem_quest.json": 15
   },
   "exclusions": [
     {
@@ -693,19 +697,23 @@
     "src/translations/menus/mobile.json": "97fb1abd78c088d346a5ed7b9b8dea70815cd637a886f6be00298a929df674af",
     "src/translations/patches/aibou_exchange.json": "08892234fe3ca688fc2b4e3a4ffe5f9c800f71d2d2069b3d9dbed02c26bd4bc7",
     "src/translations/patches/appraisal_certificate_art.json": "321e698336d96110aac03c1cfbb16f9c563525d1320c81d505664ea82fc3bd88",
+    "src/translations/patches/bank_item_stacks.json": "37fa5f768613384472a83d963d6a4ceae3c53cc8bd5cbbdd7ef0b07dcf17e19f",
     "src/translations/patches/battle_party_tactics.json": "6df2087a41b983722119ceacdea02f7f6b87c9fc5bf4f4273d36af490491bd74",
     "src/translations/patches/boss_names.json": "83bda28a92c383fbeadac3ba353aa7d820e28967ce2c9167dcceb388f885c424",
     "src/translations/patches/gift_names.json": "838b78c27a548e1f51d1f6f00d04f11ce0f2ac3217c0e40b204e483f75b62aac",
-    "src/translations/patches/greatlog_arena.json": "e19136cf46494d969fbf50bda23ddf9fc1a33e3f68a1a96ddfb59c09ad698c99",
-    "src/translations/patches/greattree_arena.json": "e6cf250f6193d59022a3417f8fd4e49fac8350c47584a92dfc96ca5362fd6767",
+    "src/translations/patches/greatlog_arena.json": "dcdec2784f776b5054bc64dab274ce2ebf2c20be3943d37aeb9c2a2126ee014e",
+    "src/translations/patches/greattree_arena.json": "041a6b0c5fe677eac20a8cc36941d3dd6b7c6153f376b8949fbccb9bb50fd92c",
     "src/translations/patches/hidden_gate.json": "6a348580bf63370c56feeadcff23721ca55824f5c8587e68879f89ff2451e22a",
     "src/translations/patches/hidden_movement.json": "2ec1459d1e7e310f4f990dcf9b22a52d604f7aa163ef0a7fd305c33c78a4ae95",
     "src/translations/patches/hidden_text.json": "33a46bb1d957f86654dc443a99e8cbb0d05ea603becd8f07d30afb7f449e6150",
     "src/translations/patches/information_menu.json": "3ba4c0735212a37a721f0dff92e972d0463b41647148ffa7525a8ec8ffde5f39",
+    "src/translations/patches/inventory_sorting.json": "cede87e0670341cb6f9f05ac1ea849988f70837b11fa59b732d57c806ba72dc5",
     "src/translations/patches/item_headers.json": "3b47ca945b4c9c725e2d8269ab4202d8f0405390eb763fc5053631068ac50fd8",
     "src/translations/patches/library_book_layout.json": "225a5c2bd4ba5af6867d425ed882409d63e8341d56f786909f2ca6482edfbf0d",
     "src/translations/patches/library_detail_art.json": "c433281936f6b6d85027bea37762acc49552c76cd85c36e68fb76444b86a84c9",
     "src/translations/patches/opening_menu_layout.json": "b954206b1c205ce8cb13ec489c0bb16b286e5b5251db5cfea27b1f1647a1334b",
+    "src/translations/patches/portal_gem.json": "9e9ad35b6a67e239c0f649064fafa915ab64697cf6ea1af4d33995ed4304612b",
+    "src/translations/patches/portal_gem_quest.json": "5e235b790a8817c166c5441a3d4dc4463b55da8778e96eb463d916de9bf00f2a",
     "src/translations/patches/pvp_wagering.json": "a725dc5499556eb6106b98d79864fdb7c5ad3f00ebf7c19d64b6f4f91091ec97",
     "src/translations/patches/regular_item_stacks.json": "5ab0644f5dd4df6b1ab3a855210318e5af59c29928c5a2ee288e9ab0dda7a730",
     "src/translations/patches/shop_menu_layout.json": "9a580882114ff94df57483801d8c1f4a34ff173b4c746ed63a47b9a83c18dee7",
@@ -794,9 +802,9 @@
     "Regular item stacks": 1,
     "Starter nickname": 1,
     "Special floor colosseum": 53,
-    "Project text": 135
+    "Project text": 170
   },
-  "revision": "7b58de9ae9595a0517dbc8967e895309abfb2426",
-  "generated_at": "2026-11-26T23:31:09-08:00",
-  "date": "26 November 2026"
+  "revision": "384d1e2e713d0f55ec8cec1a7974870b3b63e170",
+  "generated_at": "2026-11-28T14:56:17-08:00",
+  "date": "28 November 2026"
 }
