@@ -686,13 +686,13 @@
   "source_sha256": {
     "src/translations/dialogue/church.json": "61512d2a963203683f6eb0f08b05198dddba32ca143618b843db6047f8868eaf",
     "src/translations/dialogue/extra.json": "7645378ca3e11dddd6120190bca86cc80eac9837df0a56a652b9b14d6b97ecdc",
-    "src/translations/dialogue/main/0000_1999.json": "15ca32f62878c12674f8b8a769c2902c1fb0c70910b9cfdf37b3365a34c395be",
-    "src/translations/dialogue/main/2000_3999.json": "d42fad86674eba65a48ac73179b4655380f989650f2a279e2de0ddbc46a1a039",
-    "src/translations/dialogue/main/4000_6131.json": "4f72edd3602b5643f1283fa820e5459d2453f9f65980fe1df138d3069a51adff",
+    "src/translations/dialogue/main/0000_1999.json": "66427df04b4ea2aa8d381c9f373915b031da83c0aa70ebda54e44a15ea53b17f",
+    "src/translations/dialogue/main/2000_3999.json": "2889d9e6be5f6019ed5a40c25b98968f9a6f0a15f792495b559f055c7867ec04",
+    "src/translations/dialogue/main/4000_6131.json": "36effa1e15e21ab7609c2256e4975b84e8317a626bfa4ef4bf758c706015315e",
     "src/translations/dialogue/medal_appraisal.json": "f5df59fcdc9198bb6ed655fddcc3f153f739639d487d4440048ac6d687e1694c",
     "src/translations/dialogue/recruitment.json": "d3795c3552e654ac4e7530182617d763225472d4ca023adab09264dd258e92df",
     "src/translations/dialogue/services.json": "f27720c9c477cb565ee6d1a7b96e5a2731c6d42b5faf2fa7a5a073f271d5e218",
-    "src/translations/menus/general.json": "732007248184be6733f91ce512f4db45ddd1727d9405608dc082d93c44d32845",
+    "src/translations/menus/general.json": "0c107766c6d3fedad132c1ba62e03e6b17090a5adc0f2451647eb4fa50bc7c0f",
     "src/translations/menus/keyboard.json": "030099fae636fd5bcdec8b4f0df245d55fcecbd37e96490c902f835b582a64fb",
     "src/translations/menus/mobile.json": "97fb1abd78c088d346a5ed7b9b8dea70815cd637a886f6be00298a929df674af",
     "src/translations/patches/aibou_exchange.json": "08892234fe3ca688fc2b4e3a4ffe5f9c800f71d2d2069b3d9dbed02c26bd4bc7",
@@ -713,18 +713,18 @@
     "src/translations/patches/library_detail_art.json": "c433281936f6b6d85027bea37762acc49552c76cd85c36e68fb76444b86a84c9",
     "src/translations/patches/opening_menu_layout.json": "b954206b1c205ce8cb13ec489c0bb16b286e5b5251db5cfea27b1f1647a1334b",
     "src/translations/patches/portal_gem.json": "9e9ad35b6a67e239c0f649064fafa915ab64697cf6ea1af4d33995ed4304612b",
-    "src/translations/patches/portal_gem_quest.json": "5e235b790a8817c166c5441a3d4dc4463b55da8778e96eb463d916de9bf00f2a",
+    "src/translations/patches/portal_gem_quest.json": "d93faa116c2f8aeca2b1bbba0b33bf5a9010c27990b5ee6331b5c36ad0579f87",
     "src/translations/patches/pvp_wagering.json": "a725dc5499556eb6106b98d79864fdb7c5ad3f00ebf7c19d64b6f4f91091ec97",
     "src/translations/patches/regular_item_stacks.json": "5ab0644f5dd4df6b1ab3a855210318e5af59c29928c5a2ee288e9ab0dda7a730",
     "src/translations/patches/shop_menu_layout.json": "9a580882114ff94df57483801d8c1f4a34ff173b4c746ed63a47b9a83c18dee7",
-    "src/translations/patches/special_floor_colosseum.json": "ae059d6a45720038e5203b6124e6250f42ced2f09c585bab5c06bd69ab084443",
+    "src/translations/patches/special_floor_colosseum.json": "b8d165647c945d158f782bca8cfc008ff5092663f20231b981c60ad5887705a9",
     "src/translations/patches/starter_name.json": "94be0301bb7842a3f3f533b0e0b4d06a5a7ae8e8792f0cfa16d72f7a39a2059c",
     "src/translations/text/executable.json": "d8fdc40518da727e5a2eb7251fb7bb589055f535b9e5b5229ebedb013984bda5",
-    "src/translations/text/location_titles.json": "2e51fbfe9fa604cf1742fa8bb860ab5ce67a21d45e656bbe21cb40fb8b9276e2",
-    "src/translations/text/monster_captions.json": "edcd7f3a1eeeb67d3ce6c2e0d1b9da952118b100fa7f3dc6f0ecfd5ac6523087",
+    "src/translations/text/location_titles.json": "dbdf84fd89b0525079f6b2f01439b085f65ef7289d70b23a9a91584f7e684354",
+    "src/translations/text/monster_captions.json": "12cf1260fef869572385b0e6be7dc766d441a2cf27e42aa580d7231140995d90",
     "src/translations/text/static.json": "161793835e36890c6087bb97b1e658099f59a4b2a0b7a087d992f40282e93284",
     "src/translations/text/static_pools.json": "39ec47ec3018f7675ef4af75a97d5d83a7c2d48e14952e7848f8b7db5641ee3e",
-    "src/translations/text/system.json": "f51c05188a6a35353d567e305d89436ee2f3372ed9d2211f538b1cdcf933cecd"
+    "src/translations/text/system.json": "fa23bba0ae8045c821f772ede504d6ae082b55a29b95a725279d85d68fecc6bc"
   },
   "label_counts": {
     "Dialogue": 6745,
@@ -804,7 +804,7 @@
     "Special floor colosseum": 53,
     "Project text": 170
   },
-  "revision": "384d1e2e713d0f55ec8cec1a7974870b3b63e170",
-  "generated_at": "2026-11-28T14:56:17-08:00",
+  "revision": "124a078b24ed5e15e0e83179c260ce0e00c28e0e",
+  "generated_at": "2026-11-28T23:56:12-08:00",
   "date": "28 November 2026"
 }
