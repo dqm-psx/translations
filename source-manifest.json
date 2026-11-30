@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "source_repository": "https://github.com/phakic/dqm1",
-  "translation_revision": "124a078b24ed5e15e0e83179c260ce0e00c28e0e",
-  "generated_at": "2026-11-28T23:56:12-08:00",
-  "updated_from_builder_at": "2026-11-28T23:56:12-08:00",
+  "translation_revision": "98ee9bf80b71ba07f4c0f1f258daffa5e0c1a1d5",
+  "generated_at": "2026-11-29T22:27:02-08:00",
+  "updated_from_builder_at": "2026-11-29T22:27:02-08:00",
   "row_count": 10105,
   "source_file_sha256": {
     "src/translations/dialogue/church.json": "61512d2a963203683f6eb0f08b05198dddba32ca143618b843db6047f8868eaf",
@@ -49,10 +49,10 @@
     "src/translations/text/system.json": "fa23bba0ae8045c821f772ede504d6ae082b55a29b95a725279d85d68fecc6bc"
   },
   "published_sha256": {
-    "index.html": "42eca2f913c8b90b2380493cd2ca098b96c372a3e064ea393bb22244fa4c2bbb",
-    "comparison-data.json": "ab0f74d2adb78cbec40bbd343248825d47fc855f789dca00f9b8c03b765a58b2",
-    "coverage-report.json": "7a5a1655a2f19b3274459fdbe17cd951a9c85065eb852ba724f27fa4a069f568",
-    "DQM-translation-comparison.md": "498de5207f6c085d128714b837b8b9007b8f912e6a557838116d93381606241d"
+    "index.html": "5d2e39e4847e5d80f33371818b5d482bed30e1a8e11c0cc4c7e5283efcc5ef32",
+    "comparison-data.json": "bae9a6dbb1ca2256e1f3ddd7ffcca7eadd7855dc223f7023fc02793580d8e6b1",
+    "coverage-report.json": "af07cc00421b173688ab50633153524094f03dc0f99cc63ab75fc1a5a60a182b",
+    "DQM-translation-comparison.md": "7b968e9065e16b93e2e6d519834b259179394b99b1855a9ab926a6fa67d05dbc"
   },
   "builder_source_evidence": [
     {
@@ -67,10 +67,10 @@
     }
   ],
   "current_patch": {
-    "version": "v1.0.74",
+    "version": "v1.0.75",
     "edition": "current",
-    "published_at": "2026-11-13T08:55:06Z",
-    "source_revision": "11d6abacc1ce217b8f1e5521a180c3135628b296",
-    "package_sha256": "8ff3ec16f0eb78281c6718aaf96fd0dc59035a40f0cfe0a3a501a46df9ba1017"
+    "published_at": "2026-11-30T09:05:37Z",
+    "source_revision": "98ee9bf80b71ba07f4c0f1f258daffa5e0c1a1d5",
+    "package_sha256": "0e7829f63583995ab1c86db1c488ba8c92030953987a614dd1902d56daddde15"
   }
 }
