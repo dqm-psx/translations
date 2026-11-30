@@ -1,7 +1,7 @@
 # DQM translation comparison
 
-Last updated from phakic/dqm1 on 28 November 2026.
-Builder revision: `124a078b24ed5e15e0e83179c260ce0e00c28e0e`.
+Last updated from phakic/dqm1 on 29 November 2026.
+Builder revision: `98ee9bf80b71ba07f4c0f1f258daffa5e0c1a1d5`.
 
 | Entry | Labels | Japanese-PSX | Japanese-GBC DQM1 | Japanese-GBC DQM2 | Current | Current short/menu | Game Boy | Delocalized | Vibecoded | Vibecoded short/menu |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
